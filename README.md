@@ -1,6 +1,3 @@
-Got it — here’s the clean **README.md** only:
-
-```markdown
 # GoFlow
 
 ⚡ A lightweight, high-performance event bus and workflow orchestrator written in Go.  
@@ -103,9 +100,7 @@ Benchmarks, load tests, and real-world examples are especially appreciated.
 ---
 
 ## 📜 License
-
 MIT
 
-```
 
 
